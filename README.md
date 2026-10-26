@@ -9,7 +9,7 @@ The project provides a data-driven overview of sales patterns across regions, pr
 -   Python
 -   Excel/CSV dataset
 -   Power BI Desktop
--   Data Modelling
+-   Data Modeling
 
 ## Data Source
   ### Regional Sales Dataset.xlsx
